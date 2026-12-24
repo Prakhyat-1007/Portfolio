@@ -4,7 +4,7 @@ FILES
 - index.html: portfolio structure and content
 - style.css: all visual styling and responsive layouts
 
-Live Portfolio->> https://Prakhyat-1007.github.io/Prakhyat-Portfolio/
+Live Portfolio->> https://prakhyat-1007.github.io/Prakhyat-Portfolio/
 
 PERSONALIZE BEFORE PUBLISHING
 - Contact email: prakhyatagarwal9d2022@gmail.com
