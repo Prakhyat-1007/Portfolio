@@ -4,10 +4,7 @@ FILES
 - index.html: portfolio structure and content
 - style.css: all visual styling and responsive layouts
 
-HOW TO RUN
-1. Extract this folder.
-2. Open index.html in a browser.
-3. To publish, upload both files to a GitHub repository and connect it to a static hosting service such as Azure Static Web Apps.
+Live Portfolio->> https://Prakhyat-1007.github.io/Prakhyat-Portfolio/
 
 PERSONALIZE BEFORE PUBLISHING
 - Contact email: prakhyatagarwal9d2022@gmail.com
